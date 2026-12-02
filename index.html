@@ -20,7 +20,7 @@
 </head>
 <body>
     <h1>nailfile - privacy policy</h1>
-    <p class="last-updated">last updated: may 5, 2026</p>
+    <p class="last-updated">last updated: december 2, 2026</p>
 
     <p>we built nailfile so that almost everything stays on your phone. this page explains what does and doesn't leave your device, and why.</p>
 
@@ -28,28 +28,29 @@
     <ul>
         <li>photos you add to your diary or use for try-on. these are stored on your device, not in the cloud.</li>
         <li>a random anonymous id we use to count your free try-ons and link your subscription. it isn't tied to your name, email, or apple id. for users signed into icloud, this id is synced through apple's icloud key-value storage so your free-try count survives reinstalls and stays consistent across your devices. apple holds the synced copy — we don't see your apple id.</li>
-        <li>basic usage events (which screen you opened, whether a try-on succeeded, which paywall you saw) sent to posthog under the random anonymous id above. no personal content, no advertising ids, no cross-app tracking.</li>
+        <li>basic usage events (which screen you opened, whether a try-on succeeded, which paywall you saw) and crash reports, sent to posthog under the random anonymous id above. no personal content, no advertising ids, no cross-app tracking.</li>
         <li>subscription status and purchase history, handled by revenuecat.</li>
+        <li>if you send feedback, we get your note, the type you picked, which screen you were on, your app and ios version, your phone model, your language and region setting, and your anonymous id. after a failed try-on, we also get the error code. we don't get your name or email. your photos and diary stay on your phone. we keep feedback for up to 12 months.</li>
     </ul>
     <p>we do not collect your name, email, address, contacts, location, or anything you type into your diary notes. diary notes, polish brand, salon name, and tech name never leave your device.</p>
 
     <h2>what happens to your photos</h2>
     <p>diary photos stay on your device. nothing is uploaded.</p>
-    <p>try-on photos are sent to our secure server only at the moment you tap generate. the server forwards them to fal.ai's hosted ai model to render the new look, then sends the result back to you. we delete try-on uploads from our server within 30 days. we don't use your photos to train any model.</p>
+    <p>try-on photos are sent to our secure server only at the moment you tap generate. the server forwards them to fal.ai's hosted ai model to render the new look, then sends the result back to you. on the free plan, we delete try-on uploads from our server within 30 days. pro members' try-on photos are kept while the subscription is active, and deleted within 30 days after it ends. we don't use your photos to train any model.</p>
 
     <h2>third parties we use</h2>
     <ul>
         <li>fal.ai — hosts and runs the ai model that generates try-on images. photos are processed temporarily, not retained for training.</li>
-        <li>cloudflare — hosts the server that brokers try-on requests and stores temporary images.</li>
+        <li>cloudflare — hosts the server that brokers try-on requests and stores temporary images and any feedback you send.</li>
         <li>revenuecat — manages your subscription and credits.</li>
-        <li>posthog (us region) — product analytics. receives event names (like "tryon_completed", "paywall_shown", or "subscription_started") and your anonymous in-app id, along with device type, app version, and country. some events come from our server — subscription state changes from revenuecat — and use the same anonymous id. we do not send your photos, diary notes, name, email, or apple id. we do not enable session replay or ad targeting.</li>
+        <li>posthog (us region) — product analytics and crash reports. receives event names (like "tryon_completed", "paywall_shown", or "subscription_started") and your anonymous in-app id, along with device type, app version, and country. some events come from our server — try-on results (how long it took, whether it worked) and subscription changes from revenuecat — and use the same anonymous id. a crash report holds what the app was doing when it crashed, never your photos or notes. we do not send your photos, diary notes, name, email, or apple id. we do not enable session replay or ad targeting.</li>
     </ul>
 
     <h2>your choices</h2>
     <ul>
         <li>delete a diary entry to remove its photos from your device.</li>
         <li>uninstall the app to remove everything stored locally.</li>
-        <li>email us to request deletion of any try-on images still on our server, your posthog analytics record, or to ask what we have on you.</li>
+        <li>email us to request deletion of any try-on images still on our server, feedback you've sent, your posthog analytics record, or to ask what we have on you.</li>
         <li>ios's "limit ad tracking" / app tracking transparency settings apply — we don't use idfa and don't show ads, so there is nothing to opt out of there.</li>
     </ul>
 
