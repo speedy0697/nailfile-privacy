@@ -28,7 +28,7 @@
     <ul>
         <li>photos you add to your diary or use for try-on. these are stored on your device, not in the cloud.</li>
         <li>a random anonymous id we use to count your free try-ons and link your subscription. it isn't tied to your name, email, or apple id. for users signed into icloud, this id is synced through apple's icloud key-value storage so your free-try count survives reinstalls and stays consistent across your devices. apple holds the synced copy — we don't see your apple id.</li>
-        <li>basic usage events (which screen you opened, whether a try-on succeeded, which paywall you saw) and crash reports, sent to posthog under the random anonymous id above. no personal content, no advertising ids, no cross-app tracking.</li>
+        <li>basic usage events (which screen you opened, whether a try-on succeeded, which paywall you saw), crash reports, and, if you choose to answer, how you found nailfile (a pick from a list, nothing typed), sent to posthog under the random anonymous id above. no personal content, no advertising ids, no cross-app tracking.</li>
         <li>subscription status and purchase history, handled by revenuecat.</li>
         <li>if you send feedback, we get your note, the type you picked, which screen you were on, your app and ios version, your phone model, your language and region setting, and your anonymous id. after a failed try-on, we also get the error code. we don't get your name or email. your photos and diary stay on your phone. we keep feedback for up to 12 months.</li>
     </ul>
@@ -43,7 +43,7 @@
         <li>fal.ai — hosts and runs the ai model that generates try-on images. photos are processed temporarily, not retained for training.</li>
         <li>cloudflare — hosts the server that brokers try-on requests and stores temporary images and any feedback you send.</li>
         <li>revenuecat — manages your subscription and credits.</li>
-        <li>posthog (us region) — product analytics and crash reports. receives event names (like "tryon_completed", "paywall_shown", or "subscription_started") and your anonymous in-app id, along with device type, app version, and country. some events come from our server — try-on results (how long it took, whether it worked) and subscription changes from revenuecat — and use the same anonymous id. a crash report holds what the app was doing when it crashed, never your photos or notes. we do not send your photos, diary notes, name, email, or apple id. we do not enable session replay or ad targeting.</li>
+        <li>posthog (us region) — product analytics and crash reports. receives event names (like "tryon_completed", "paywall_shown", or "subscription_started") and your anonymous in-app id, along with device type and app version. some events come from our server — try-on results (how long it took, whether it worked) and subscription changes from revenuecat — and use the same anonymous id. a crash report holds what the app was doing when it crashed, never your photos or notes. we do not send your photos, diary notes, name, email, or apple id. we do not enable session replay or ad targeting.</li>
     </ul>
 
     <h2>your choices</h2>
