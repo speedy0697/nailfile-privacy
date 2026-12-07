@@ -20,38 +20,35 @@
 </head>
 <body>
     <h1>nailfile - privacy policy</h1>
-    <p class="last-updated">last updated: december 2, 2026</p>
+    <p class="last-updated">last updated: december 7, 2026</p>
 
-    <p>we built nailfile so that almost everything stays on your phone. this page explains what does and doesn't leave your device, and why.</p>
+    <p>almost everything stays on your phone. here's what leaves it, and why.</p>
 
     <h2>what we collect</h2>
     <ul>
-        <li>photos you add to your diary or use for try-on. these are stored on your device, not in the cloud.</li>
-        <li>a random anonymous id we use to count your free try-ons and link your subscription. it isn't tied to your name, email, or apple id. for users signed into icloud, this id is synced through apple's icloud key-value storage so your free-try count survives reinstalls and stays consistent across your devices. apple holds the synced copy — we don't see your apple id.</li>
-        <li>basic usage events (which screen you opened, whether a try-on succeeded, which paywall you saw), crash reports, and, if you choose to answer, how you found nailfile (a pick from a list, nothing typed), sent to posthog under the random anonymous id above. no personal content, no advertising ids, no cross-app tracking.</li>
-        <li>subscription status and purchase history, handled by revenuecat.</li>
-        <li>if you send feedback, we get your note, the type you picked, which screen you were on, your app and ios version, your phone model, your language and region setting, and your anonymous id. after a failed try-on, we also get the error code. we don't get your name or email. your photos and diary stay on your phone. we keep feedback for up to 12 months.</li>
+        <li>try-on photos, when you tap generate. we send them to fal.ai to make your look. deleted from our server within 30 days (pro: kept while you're subscribed, then deleted within 30 days). never used to train ai.</li>
+        <li>a random anonymous id that counts your free try-ons and links your subscription. not tied to your name, email or apple id. icloud syncs it, so your count survives reinstalls.</li>
+        <li>usage and crash data, to see what works and fix what breaks: screens you open, how try-ons, the paywall and your subscription go, crashes, and how you found nailfile if you answer. sent to posthog with your anonymous id, device type and app version. no session replay.</li>
+        <li>your subscription and credits, handled by revenuecat.</li>
+        <li>if you came from an app store ad, which one. a short-lived code from apple lets revenuecat ask apple which ad and search word it was, so we can tell if our ads work. apple's own ad check, not tracking.</li>
+        <li>feedback, if you send it: your note, its type, the screen, app and ios version, phone model, language and region, your anonymous id, and the error code after a failed try-on. kept up to 12 months.</li>
     </ul>
-    <p>we do not collect your name, email, address, contacts, location, or anything you type into your diary notes. diary notes, polish brand, salon name, and tech name never leave your device.</p>
-
-    <h2>what happens to your photos</h2>
-    <p>diary photos stay on your device. nothing is uploaded.</p>
-    <p>try-on photos are sent to our secure server only at the moment you tap generate. the server forwards them to fal.ai's hosted ai model to render the new look, then sends the result back to you. on the free plan, we delete try-on uploads from our server within 30 days. pro members' try-on photos are kept while the subscription is active, and deleted within 30 days after it ends. we don't use your photos to train any model.</p>
+    <p>never collected: your name, email, address, contacts or location. your diary (photos, notes, polish brand, salon, tech) never leaves your phone. no advertising id (idfa), no cross-app tracking and no ads in the app, so no tracking prompt.</p>
 
     <h2>third parties we use</h2>
     <ul>
-        <li>fal.ai — hosts and runs the ai model that generates try-on images. photos are processed temporarily, not retained for training.</li>
-        <li>cloudflare — hosts the server that brokers try-on requests and stores temporary images and any feedback you send.</li>
-        <li>revenuecat — manages your subscription and credits.</li>
-        <li>posthog (us region) — product analytics and crash reports. receives event names (like "tryon_completed", "paywall_shown", or "subscription_started") and your anonymous in-app id, along with device type and app version. some events come from our server — try-on results (how long it took, whether it worked) and subscription changes from revenuecat — and use the same anonymous id. a crash report holds what the app was doing when it crashed, never your photos or notes. we do not send your photos, diary notes, name, email, or apple id. we do not enable session replay or ad targeting.</li>
+        <li>fal.ai — runs the try-on ai. it processes photos temporarily and doesn't train on them.</li>
+        <li>cloudflare — hosts our server, temporary try-on images and feedback.</li>
+        <li>revenuecat — subscriptions, credits, and which app store ad you came from.</li>
+        <li>posthog (us region) — usage and crash data.</li>
+        <li>apple — icloud sync of your anonymous id.</li>
     </ul>
+    <p>each one gets only what it needs for its job and must protect it as carefully as this page does.</p>
 
     <h2>your choices</h2>
     <ul>
-        <li>delete a diary entry to remove its photos from your device.</li>
-        <li>uninstall the app to remove everything stored locally.</li>
-        <li>email us to request deletion of any try-on images still on our server, feedback you've sent, your posthog analytics record, or to ask what we have on you.</li>
-        <li>ios's "limit ad tracking" / app tracking transparency settings apply — we don't use idfa and don't show ads, so there is nothing to opt out of there.</li>
+        <li>delete a diary entry to remove its photos, or uninstall to remove everything on your phone.</li>
+        <li>email us to delete try-on images on our server, your feedback or your analytics record, or to ask what we hold.</li>
     </ul>
 
     <h2>children</h2>
